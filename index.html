@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="fr-ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TP1</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Storm&display=swap" rel="stylesheet">
+
+    <style>
+      div.fixed {
+        position: fixed;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-around;
+        align-items: center;
+        width: 100%;
+        height: 110px;
+        padding: 13px;
+      }
+      div.sticky {
+        position: sticky;
+        top: 30px;
+        background-color: rgb(70, 70, 240);
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        align-items: center;
+        justify-content: center;
+        height: 40px;
+        width: 105px;
+        margin-left: 20px;
+        padding: 10px;
+        border: 3px solid rgb(0, 38, 255);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header id="menu">
+        <h1>Introduction à l'escalade</h1>
+        <div class="fixed">
+          <nav>
+            <a href="#interieur">Escalade d'intérieur</a>
+            <a href="#exterieur">Escalade d'extérieur</a>
+          </nav>
+        </div>
+      </header>
+
+      <section id="interieur">
+        <h2>L'escalade d'intérieur</h2>
+        <div class="style-h3-interieur">
+          <h3 class="h3-int">Le "Bloc"</h3>
+          <div class="style1-p-img" id="cont1-p-img">
+            <p class="p-interieur">
+              On commence les différents types d'escalade avec ces deux
+              disciplines. L’escalade de bloc a été créée par des adeptes de la
+              paroi et des alpinistes qui voulaient s’entraîner ou se divertir
+              durant des journées de repos ou de pluie. À l’intérieur, comme à
+              l’extérieur, cette discipline se pratique sans corde, ni harnais
+              et consiste à grimper sur des murs ou des roches qui s’élèvent à
+              environ 5 m de hauteur. Des matelas de protection appelés « crash
+              pads » ou tapis de réception sont disposés au sol pour amortir les
+              chutes. L’un des avantages du bloc? Ça ne coûte pas trop cher :
+              des chaussons (que vous pourrez louer sur place pour quelques
+              dollars) et de la magnésie (de la « pof » dans le jargon), voilà
+              tout ce qu’il vous faut pour pratiquer cette discipline. Et vous
+              n’avez pas besoin de partenaire. Il suffit de vous rendre dans une
+              salle d’escalade de bloc. Cela peut sembler intimidant, mais
+              sachez que la communauté est généralement très accueillante.
+            </p>
+            <figure>
+              <img
+                class="img-interieur"
+                src="assets/Images/escalade bloc.jpg"
+                alt="bloc"
+              />
+            </figure>
+          </div>
+          <div class="style-h3-interieur" id="moulinette">
+            <h3 class="h3-int">La moulinette</h3>
+            <div class="style1-p-img" id="cont2-p-img">
+              <figure>
+                <img
+                  class="img-interieur"
+                  src="assets/Images/escalade moulinette.webp"
+                  alt="moulinette"
+                />
+              </figure>
+              <p>
+                Autre type d'escalade : la moulinette. En moulinette, on évolue
+                en binôme (en paire). C’est généralement la première discipline
+                pratiquée avant de passer à l’escalade sportive. On passe une
+                corde dans un ancrage au sommet de la voie (en salle, la corde
+                est déjà attachée à l’encrage). Une extrémité de la corde est
+                attachée au harnais du grimpeur ou de la grimpeuse. L’autre bout
+                de la corde est tenu fermement par la personne au pied de la
+                voie, c'est ce qu'on appelle l'assurage. Celle-ci est
+                responsable d’assurer la personne qui grimpe pour empêcher les
+                chutes et de l’aider à redescendre.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="sticky">
+        <a href="#menu"> Retour au menu </a>
+      </div>
+      <section id="exterieur">
+        <h2>L'escalade d'extérieur</h2>
+        <div class="style-h3-exterieur">
+          <div class="h2-img-p">
+            <h3>Traditionnelle « trad »</h3>
+            <figure>
+              <img
+                class="img-exterieur"
+                src="assets/Images/escalade trad.jpg"
+                alt="trad"
+              />
+              <figcaption>
+                L'escalade traditionnelle est considérée comme la quintessence
+                de l’escalade. Pratiquer cette discipline, c’est partir à
+                l’aventure, car il n'y a pas d'itinéraire prédéterminé. En «
+                trad », vous devez porter tout le matériel de protection
+                nécessaire pour grimper une paroi rocheuse et placer le matériel
+                de protection dans les fissures naturelles pour vous protéger
+                des chutes. Contrairement à l’escalade sportive, aucune
+                plaquette n’est fixée aux parois. La "trad" respecte aussi les
+                principes du Sans Trace, car les protections modernes sont
+                amovibles, laissant ainsi les parois plus intactes pour les
+                autres grimpeurs et grimpeuses.
+              </figcaption>
+            </figure>
+          </div>
+          <div class="h2-img-p">
+            <div id="p-img-sport">
+              <h3>L'escalade sportive (premier de cordée)</h3>
+              <p>
+                L’escalade sportive consiste à grimper sur une paroi en plaçant
+                des dégaines dans des plaquettes déjà fixées le long de la voie
+                afin de se protéger en cas de chute. Cette discipline nécessite
+                plus de matériel, entre autres : corde, harnais, chaussons,
+                casque, dégaines, magnésie, assureur et sac à magnésie. À
+                l’intérieur, les dégaines seront déjà fixées au mur. Cette
+                discipline se pratique à deux et un assurage est nécessaire.
+              </p>
+              <img
+                id="esc-sport"
+                src="assets/Images/umeaiv4qk1vn0gogoppn.avif"
+                alt="esc-sport"
+              />
+            </div>
+          </div>
+          <div class="h2-img-p">
+            <h3>L'escalade de glace</h3>
+            <figure>
+              <img
+                class="img-exterieur"
+                src="assets/Images/escalade glace.jpg"
+                alt="glace"
+              />
+              <figcaption>
+                Dernier type d'escalade : celle de glace. Comme son nom
+                l’indique, l’escalade sur glace consiste à grimper sur une paroi
+                glacée avec des piolets et des crampons. Toutefois, il y a un
+                monde de différence entre l’escalade de rocher et celle de
+                glace. Même si vous êtes un grimpeur ou une grimpeuse d’un bon
+                calibre, mieux vaut suivre un cours d’initiation avant
+                d’explorer l’univers vertical glacé, car vous devrez apprendre
+                de nouvelles techniques.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <h2 id="h2-footer">Sources</h2>
+        <h3>Article</h3>
+        <ul>
+          <li>
+            <p>
+              https://conseils.decathlon.ca/escalade-101-tout-ce-quil-faut-savoir
+            </p>
+          </li>
+        </ul>
+        <h3>Images</h3>
+
+        <li>
+          <p>
+            https://conseils.decathlon.ca/escalade-101-tout-ce-quil-faut-savoir
+          </p>
+        </li>
+        <li>
+          <p>https://cafebloc.com/</p>
+        </li>
+        <li>
+          <p>https://www.lecrux.com/styles-descalade</p>
+        </li>
+        <li>
+          <p>https://www.grimper.com/news-caro-ciavaldini-trad-peau</p>
+        </li>
+        <li>
+          <p>
+            https://www.guides-thones-manigod.fr/activites/cascade-de-glace/
+          </p>
+        </li>
+        <li>
+          <p>
+            https://www.olympics.com/fr/infos/l-escalade-sportive-aux-olympic-qualifier-series-tout-ce-que-vous-devez-savoir
+          </p>
+        </li>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+}
+main {
+  background-color: rgb(33, 33, 33);
+}
+/**************** Header ****************/
+#menu {
+  background-color: rgb(70, 70, 240);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  height: 100px;
+}
+nav {
+  background-color: rgb(0, 174, 255);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+  width: 30%;
+  height: 52%;
+  border: 3px solid black;
+
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+/**************** section escalade d'intérieur ****************/
+#interieur {
+  background-color: rgb(102, 95, 95);
+  height: 1050px;
+  width: 80%;
+  margin: auto;
+}
+.style-h3-interieur {
+  /* background-color: aqua; */
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+}
+.style1-p-img {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+.img-interieur {
+  width: 300px;
+}
+.h3-int {
+  padding-left: 20px;
+}
+.p-interieur {
+  text-indent: 15px;
+  padding: 50px;
+}
+/**************** section escalade d'extérieur ****************/
+#exterieur {
+  background-color: sandybrown;
+  width: 80%;
+  margin: auto;
+  height: 900px;
+}
+.style-h3-exterieur {
+  /* background-color: aqua; */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-around;
+  align-items: center;
+  height: 873px;
+}
+#p-exterieur {
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+align-items: center;
+  height: 300px;
+}
+.h2-img-p {
+  /* background-color: blue; */
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+  height: 800px;
+  width: 400px;
+}
+.img-exterieur {
+  width: 400px;
+  height: 500px;
+  padding-top: 28px ;
+}
+#esc-sport{
+  height: 250px;
+  width: 400px;
+}
+#p-img-sport{
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center ;
+  justify-content: end;
+  height: 800px;
+}
+/**************** bas de page ****************/
+footer {
+  background-color: burlywood;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: center;
+}
+#h2-footer{
+  margin: 20px;
+  padding-bottom: 40px;
+}
+/**************** attributs commun ****************/
+h2 {
+  display: flex;
+  justify-content: center;
+  font-family: "Rubik Storm", sans-serif;;
+}
+
+p {
+  padding: 50px;
+}
+#a-sticky {
+  background-color: rgb(70, 70, 240);
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  height: 45px;
+  width: 105px;
+  margin-left: 20px;
+  padding: 10px;
+  border: 2px solid black;
+}
